@@ -1,0 +1,13 @@
+# Closed source. The repo publishes the compiled CLI only.
+src/
+scripts/
+bin/
+template/
+test/
+package.json
+package-lock.json
+node_modules/
+build/
+
+# The exe is a release asset: it is over GitHub's 100 MB per-file git limit.
+dist/
