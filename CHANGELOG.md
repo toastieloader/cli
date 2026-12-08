@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.0
+
+- `toastie build` writes encrypted `.tfm` files. The name is unchanged, and
+  older unencrypted `.tfm` files still install and load.
+
 ## 0.1.0
 
 - `toastie create`, `build`, `dev`, `install` and `config`.
