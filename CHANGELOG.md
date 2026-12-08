@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0
+
+- `toastie build` writes the new binary `.tfm` container. A file built by an
+  older version no longer installs or loads.
+
 ## 0.2.0
 
 - `toastie build` writes encrypted `.tfm` files. The name is unchanged, and
